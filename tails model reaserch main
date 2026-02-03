@@ -1,1 +1,7 @@
-the original tails model i made consisted of measuring tails of 2 things delta/size/imbalanace as stated in original model outputs
+the original tails model i made consisted of measuring tails of 2 things delta/size/imbalanace the plots are in the main repository but the data was.
+
+Residuals and pot (peaks over threashold) this Shows the delta residual stream vs POT thresholds and count of threshold breaches, so each excedence can indicate extreme delta tails meaning a higher chance of movement,
+or a balanced auction
+
+Hill plot 
+This tracks how the hill estimator changes as you include more top-k extremes when the curve flattens, that’s the stable tail index, here it settles bettween 1.7-1.6 ish, indicating a fatter tail than a gaussian assumption behacing like a power tail.
